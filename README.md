@@ -1,72 +1,177 @@
-# Vibe Analysis — Interactive E-Commerce Dashboard
+# 🛒 RetailPulse UK | E-Commerce Analytics Dashboard
 
-Data Analyst portfolio project: raw business data → cleaned star schema → interactive HTML dashboard.
+### Turning E-Commerce Data into Actionable Business Insights
 
-## Quick Start (Windows + Chrome)
+An end-to-end **Data Analytics Portfolio Project** built using SQL, Python, Pandas, HTML, and JavaScript to explore UK e-commerce data, understand customer purchasing behavior, and uncover product and order trends through an interactive dashboard.
 
-1. Unzip `Interactive_Dashboard_Project.zip` anywhere on your laptop.
-2. Open the folder `Interactive_Dashboard_Project/dashboard/`.
-3. Double-click `index.html` (or right-click → Open with → Google Chrome).
+---
 
-No install, no server, no internet required after download.  
-Chart.js is included locally. All data is embedded in the HTML.
+## 📌 Project Overview
 
-## Project Structure
+**RetailPulse UK** is an end-to-end data analytics project focused on exploring and analyzing UK e-commerce transactions.
 
+The project transforms raw CSV datasets into structured, analysis-ready data using SQL and Python. The resulting insights are presented through an interactive web-based dashboard.
+
+### 🎯 Key Objectives
+
+- Analyze overall e-commerce order trends.
+- Understand customer purchasing behavior.
+- Identify product performance and revenue drivers.
+- Explore customer retention and repeat purchasing patterns.
+- Build an interactive dashboard for business reporting.
+- Convert raw transactional data into actionable insights.
+
+---
+
+## 📊 Project Dashboard
+
+The project includes an interactive web dashboard developed using Python, HTML, and JavaScript.
+
+**Dashboard Preview:**  
+📄 `RetailPulse-UK-Ecommerce-Vibe-Analytics Dashboard.pdf`
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Technology | Purpose |
+|---|---|
+| SQL | Data cleaning, joins, and KPI analysis |
+| Python | Data analysis and transformation |
+| Pandas | Data manipulation and EDA |
+| NumPy | Numerical operations |
+| HTML | Dashboard structure |
+| JavaScript | Dashboard interactivity |
+| Jupyter Notebook | Data analysis and development |
+| Cursor AI | AI-assisted development and debugging |
+
+---
+
+## 🔄 Project Workflow
+
+### 1. Business Requirement Analysis
+- Prepared a Business Requirements Document (BRD).
+- Defined project objectives, scope, and deliverables.
+- Identified important business questions and KPIs.
+
+### 2. Data Cleaning & Preparation – SQL
+- Imported customer, order, and product datasets.
+- Checked primary and foreign key relationships.
+- Identified duplicate records and data-quality issues.
+- Validated data types and date formats.
+- Prepared structured datasets for analysis.
+
+### 3. Exploratory Data Analysis – Python
+- Used Pandas and NumPy for data cleaning.
+- Combined datasets for meaningful analysis.
+- Explored customer purchasing patterns.
+- Analyzed order volume and product performance.
+- Calculated relevant business metrics.
+
+### 4. Interactive Dashboard Development
+- Developed a custom web-based dashboard.
+- Used HTML and JavaScript for dashboard design and interactivity.
+- Integrated Python-based data processing.
+- Presented business KPIs and analytical findings.
+- Exported dashboard reports into PDF format.
+
+---
+
+## 📁 Dataset Information
+
+**Dataset Source:** `archive (1).zip`
+
+The dataset contains four CSV files:
+
+| File Name | Description |
+|---|---|
+| `customers.csv` | Customer information and identifiers |
+| `orders.csv` | E-commerce order and transaction records |
+| `products.csv` | Product catalog information |
+| `data_dictionary.csv` | Dataset schema and column descriptions |
+
+**Dataset Size:**
+- Compressed: Approximately 96.6 KB
+- Uncompressed: Approximately 616.5 KB
+
+---
+
+## 📂 Repository Structure
+
+```text
+RetailPulse-UK-Ecommerce-Vibe-Analytics/
+│
+├── 📄 README.md
+│
+├── 📑 Business Requirements Document (BRD).pdf
+│
+├── 📊 RetailPulse-UK-Ecommerce-Vibe-Analytics Dashboard.pdf
+│
+├── 📦 RetailPulse-UK-Ecommerce-Vibe-Analytics-Dashboard-Zip.zip
+│
+├── 📁 data/
+│   └── archive (1).zip
+│
+├── 📁 sql/
+│   └── SQL analysis scripts
+│
+├── 📁 notebooks/
+│   └── Python EDA and data cleaning
+│
+└── 📁 dashboard/
+    └── Dashboard development files
 ```
-Interactive_Dashboard_Project/
-├── README.md
-├── dashboard/
-│   ├── index.html          ← Open this file in Chrome
-│   └── chart.umd.min.js    ← Chart.js v4.4.1 (offline)
-├── data/
-│   ├── cleaned/            ← Star-schema tables
-│   │   ├── fact_orders.csv
-│   │   ├── dim_customer.csv
-│   │   ├── dim_product.csv
-│   │   └── dim_date.csv
-│   └── raw/                ← Original source CSVs
-│       ├── orders.csv
-│       ├── customers.csv
-│       ├── products.csv
-│       └── data_dictionary.csv
-└── docs/
-    └── DATA_MODEL.md
-```
 
-## Dashboard Features
+---
 
-- **KPI cards:** Revenue, Profit, Orders, Customers + MoM growth %
-- **Monthly Revenue & Profit** trend chart
-- **Revenue by Category** doughnut chart
-- **Profit by Region** bar chart
-- **Top 10 Products** table (revenue, profit, margin, units)
-- **Filters:** Year, Region, Category (live update)
-- **Reset Filters** button
-- Fully responsive (desktop / tablet / mobile)
-- Cancelled orders excluded from metrics
+## 🤖 How Cursor AI Was Used
 
-## Data Model (Star Schema)
+Cursor AI supported the development process in several areas:
 
-| Table | Type | Grain | Rows |
-|-------|------|-------|------|
-| fact_orders | Fact | Order line item | 4,352 |
-| dim_customer | Dimension | Customer | 800 |
-| dim_product | Dimension | Product SKU | 20 |
-| dim_date | Dimension | Calendar day | 304 |
+- **SQL Development:** Drafting SQL queries, joins, and data-quality checks.
+- **Python Development:** Assisting with data cleaning and analysis scripts.
+- **Dashboard Development:** Supporting HTML, JavaScript, and dashboard functionality.
+- **Debugging:** Identifying and resolving development errors.
+- **Documentation:** Improving project documentation and README structure.
 
-**Period:** January 2026 – October 2026 (UK e-commerce)
+All AI-assisted code and queries were manually reviewed and validated against the actual dataset schemas.
 
-## How Metrics Are Calculated
+---
 
-- **Revenue / Profit:** Sum of `total_revenue_gbp` / `net_profit_gbp` from non-cancelled line items
-- **Orders:** Count of distinct `order_id`
-- **Customers:** Count of distinct `customer_id`
-- **Margin:** Profit ÷ Revenue × 100
-- **MoM growth:** Latest month vs previous month within the current filter selection
+## 📑 Project Deliverables
 
-## Notes
+The repository includes the following project resources:
 
-- The dashboard HTML embeds the analytical dataset so it runs offline.
-- Cleaned CSVs are provided for further analysis in Excel, Python, or Power BI.
-- Original raw files are included for reproducibility.
+| Deliverable | File |
+|---|---|
+| Business Requirements | `Business Requirements Document (BRD).pdf` |
+| Project Documentation | `README.md` |
+| Dashboard Report | `RetailPulse-UK-Ecommerce-Vibe-Analytics Dashboard.pdf` |
+| Dashboard Source Package | `RetailPulse-UK-Ecommerce-Vibe-Analytics-Dashboard-Zip.zip` |
+| Raw Dataset | `archive (1).zip` |
+
+---
+
+## 💡 Business Value
+
+This project demonstrates how SQL and Python can be combined to transform raw e-commerce data into meaningful business insights.
+
+It provides an analytical foundation for understanding customer behavior, monitoring order trends, and evaluating product performance.
+
+---
+
+## 👨‍💻 Project Information
+
+**Project Name:** RetailPulse UK – E-Commerce Analytics
+
+**Project Type:** End-to-End Data Analytics
+
+**Domain:** E-Commerce & Retail Analytics
+
+**Technologies:** SQL | Python | Pandas | NumPy | HTML | JavaScript
+
+**AI Development Assistant:** Cursor AI
+
+---
+
+### ⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
